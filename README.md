@@ -59,15 +59,4 @@ Some client and freelance projects are private (automation, data extraction and 
 
 > Open to internship and junior roles in backend development, cybersecurity (blue team) or data.
 
-Didn't get the snake app but made a robot for stock market haha!
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="line" >
-  
-#### For now my GitHub repositories are only about summaries and study projects
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="line" >
-###  🔭 I’m currently working on:
-(most of the time) I'm in front of the PC studying. But I also assemble and sell hardware (mostly PC's) in tenders for local government (councils selling). My main interests in programming are Algorithms,
-Cyber Security and Data Science, so currently I'm studying "The Complete Data Science & Machine Learning Bootcamp" from AppBrewery, a Tech degree in CyberSecurity (Curso de Defesa Cibernetica na Wyden) and other courses on Alura, freecodecamp and codecademy
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="line" >
-##  🌱 What I’m currently studying and the Tech I use: 
-<img src="https://cdn.icon-icons.com/icons2/2107/PNG/512/file_type_vscode_icon_130084.png" alt="My Skills" width="50" height="50"> <img src="https://pandas.pydata.org//static/img/favicon_white.ico" alt="My Skills" width="50" height="50"> <img src="https://cdn-icons-png.flaticon.com/512/8616/8616578.png" alt="My Skills" width="50" height="50"> <img src="https://cdn.iconscout.com/icon/free/png-256/free-data-science-46-1170621.png" alt="My Skills" width="50" height="50"> <img src="https://cdn-icons-png.flaticon.com/128/4025/4025644.png" alt="My Skills" width="50" height="50"> [![My Skills](https://skillicons.dev/icons?i=py,html,django,git&theme=dark)](https://skillicons.dev) <img src="https://cdn-icons-png.flaticon.com/512/4248/4248443.png" alt="My Skills" width="50" height="50">
 
