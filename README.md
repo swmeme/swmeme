@@ -4,32 +4,70 @@
 
 **Backend developer · Cybersecurity · Data**
 
-I build small, well-documented systems in Python, with a focus on backend architecture, security and data. I care about clear code, automated tests and READMEs that explain the problem, the decisions and how to run the project.
+# Walter Piragine
 
-- Studying **Defesa Cibernética** at Wyden (expected Jul 2026)
-- **IBM Back-end Professional Certificate** — in progress
-- **Data Science & Machine Learning Bootcamp** — AppBrewery, in progress
-- Fortaleza, Brazil (UTC-3) · open to remote
+Escrevo Python para automação, back-end e segurança. A maioria dos meus projetos é pequena, testada e documentada.
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/walterpiragine/">
+    <img src="https://img.shields.io/badge/LinkedIn-Walter%20Piragine-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:walter.jnior@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-walter.jnior%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+  </a>
+</p>
 
-## Featured projects
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python" title="Python">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="40" height="40" alt="FastAPI" title="FastAPI">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" width="40" height="40" alt="Flask" title="Flask">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="40" height="40" alt="Django" title="Django">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="40" height="40" alt="SQLite" title="SQLite / SQL">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40" height="40" alt="Docker" title="Docker">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40" height="40" alt="Linux" title="Linux">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git" title="Git">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="40" height="40" alt="C#" title="C#">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40" alt="HTML" title="HTML">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="40" height="40" alt="Bash" title="Bash">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" width="40" height="40" alt="Selenium" title="Selenium">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40" height="40" alt="pandas" title="pandas">
+</p>
 
-### [mini-siem](https://github.com/swmeme/mini-siem) — security log detection
-A small SIEM written in pure Python: parses Linux authentication, web and JSON logs, normalizes events, correlates them with sliding-window rules, stores alerts in SQLite and generates a self-contained HTML incident report.
-**Stack:** Python · SQLite · MITRE ATT&CK · unittest  
-**Highlights:** 3 log parsers · 6 detection rules · 35 tests · CLI with `--fail-on high`
+## Projetos
 
-### [OOP-PYTHON](https://github.com/swmeme/OOP-PYTHON) — object-oriented design study
-A didactic banking system built to practice OOP: encapsulation, composition, statements, transfers and automated tests. The README documents the model, the design decisions and a chapter-by-chapter study guide.
-**Stack:** Python · OOP · unittest  
-**Highlights:** 39 tests · protected state · clear separation between rules and messages
+- [bll-compras-scraper](https://github.com/swmeme/bll-compras-scraper) — Automação desktop para licitações: Selenium, parsing de HTML, Excel e propostas em Word. Usada da inscrição à entrega.
+- [mini-siem](https://github.com/swmeme/mini-siem) — Projeto de estudo: um SIEM pequeno em Python puro, com parsers de logs, regras de correlação e relatório HTML.
+- [OOP-PYTHON](https://github.com/swmeme/OOP-PYTHON) — Estudo de POO com encapsulamento, composição e 39 testes.
 
-### [DS_bootcamp](https://github.com/swmeme/DS_bootcamp) — data science notebooks
-Notebooks and exercises from the Data Science & Machine Learning bootcamp: data cleaning, exploratory analysis, visualization and model evaluation.
-**Stack:** Python · pandas · NumPy · Matplotlib · Jupyter
+MVP privado: recepcionista virtual de WhatsApp (FastAPI, segurança de webhook, agendamento). Código sob demanda.
 
----
+## GitHub
+
+<p align="center">
+  <picture>
+    <source srcset="https://github-stats-extended.vercel.app/api?username=swmeme&show_icons=true&theme=dark_github&hide_border=true" media="(prefers-color-scheme: dark)">
+    <img src="https://github-stats-extended.vercel.app/api?username=swmeme&show_icons=true&theme=light_github&hide_border=true" height="160" alt="Estatísticas do GitHub">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source srcset="https://streak-stats.demolab.com?user=swmeme&theme=dark&hide_border=true" media="(prefers-color-scheme: dark)">
+    <img src="https://streak-stats.demolab.com?user=swmeme&theme=default&hide_border=true" height="160" alt="Sequência de contribuições">
+  </picture>
+</p>
+
+## Stack
+
+Python, SQL, FastAPI, Flask, Django, Docker, Linux, Git.
+
+## Formação
+
+- Tecnólogo em Defesa Cibernética — Wyden (jul/2027)
+- Certificado Profissional de Desenvolvimento Back-end — IBM, concluído
+
+Aberto a estágio e posições júnior em desenvolvimento back-end, segurança ou dados.
+
 
 ## Stack
 
