@@ -1,50 +1,60 @@
-<h2 align="center"> 🖖 Hello there, Welcome to my Github profile. <br> <br>  My name is Walter <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="line" >
-
- ### I'm Brazilian and a self-taught programmer. <br> <br> 
-My journey with programming began in the mid-2020, exactly at the beginning of the pandemic 😷. <br>I wanted to make a snake game (yes that one, in the old Nokia phones), after several attempts I gave up 😓😩🥵.<br> <br> Then I remembered Master Yoda's quote: <em>__"Do or do not, there is no try."__ </em> <br><br> I filled myself with desire and I really wanted to do it!!! So I sat down in front of the computer again and since then I have fallen more and more in love with logic, syntax, data structures, algorithms, and this whole universe that is programming.
-
-Didn't get the snake app but made a robot for stock market haha!
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="line" >
-  
-#### For now my GitHub repositories are only about summaries and study projects
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="line" >
-
-###  🔭 I’m currently working on:
-(most of the time) I'm in front of the PC studying. But I also assemble and sell hardware (mostly PC's) in tenders for local government (councils selling). My main interests in programming are Algorithms,
-Cyber Security and Data Science, so currently I'm studying "The Complete Data Science & Machine Learning Bootcamp" from AppBrewery, a Tech degree in CyberSecurity (Curso de Defesa Cibernetica na Wyden) and other courses on Alura, freecodecamp and codecademy
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="line" >
-
-
-
-##  🌱 What I’m currently studying and the Tech I use: 
-<img src="https://cdn.icon-icons.com/icons2/2107/PNG/512/file_type_vscode_icon_130084.png" alt="My Skills" width="50" height="50"> <img src="https://pandas.pydata.org//static/img/favicon_white.ico" alt="My Skills" width="50" height="50"> <img src="https://cdn-icons-png.flaticon.com/512/8616/8616578.png" alt="My Skills" width="50" height="50"> <img src="https://cdn.iconscout.com/icon/free/png-256/free-data-science-46-1170621.png" alt="My Skills" width="50" height="50"> <img src="https://cdn-icons-png.flaticon.com/128/4025/4025644.png" alt="My Skills" width="50" height="50"> [![My Skills](https://skillicons.dev/icons?i=py,html,django,git&theme=dark)](https://skillicons.dev) <img src="https://cdn-icons-png.flaticon.com/512/4248/4248443.png" alt="My Skills" width="50" height="50">
-
-
-
- 📫 How to reach me: <br> <br>
-<div>
-<a href = "mailto:walter.jnior@gmail.com"><img loading="lazy" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/walterpiragine/" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>   
-</div> 
 <p align="center">
+  <img src="./banner.svg" alt="Walter Piragine — Backend, Cybersecurity, Data" width="100%">
+</p>
 
- <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="line" >
+**Backend developer · Cybersecurity · Data**
 
+I build small, well-documented systems in Python, with a focus on backend architecture, security and data. I care about clear code, automated tests and READMEs that explain the problem, the decisions and how to run the project.
 
-<h2 align="center">
-<a href="https://github.com/swmeme/github-readme-stats"> <img align="center" src="https://github-readme-stats.vercel.app/api?username=swmeme&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true" alt="Walter's github stats" /></a> | <a href="https://github.com/swmeme/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=swmeme&layout=compact&theme=github_dark&hide_border=true" /></a> 
-<p align="center">
+- Studying **Defesa Cibernética** at Wyden (expected Jul 2026)
+- **IBM Back-end Professional Certificate** — in progress
+- **Data Science & Machine Learning Bootcamp** — AppBrewery, in progress
+- Fortaleza, Brazil (UTC-3) · open to remote
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="line" >
- 
-### ⚡ Fun fact: <small> I am a huge star wars fan and I like to follow F1 #GOFERRARI!!!, and when I'm not working, or studying, or with my wife I'm probably taking care of the garden or playing some video-game 🎮🕹️</small>
+---
 
-<h2 align="center">
-<img src="https://media.tenor.com/gWY3kXb_Vn0AAAAd/darth-vader-vader.gif" alt="vader" width="100" height="100"> <img src="https://media.tenor.com/2CCxoJnxsckAAAAC/car-speed.gif" alt="Formulaone" width="100" height="100"> <img src="https://media.tenor.com/YxQ7dqEdZjIAAAAd/ferrari-sf23.gif" alt="Formulaone" width="100" height="100"> <img src="https://media.tenor.com/0SUomFMYna8AAAAd/darth-vader-vader.gif" alt="vader" width="100" height="100"> 
-<p align="center">
+## Featured projects
 
+### [mini-siem](https://github.com/swmeme/mini-siem) — security log detection
+A small SIEM written in pure Python: parses Linux authentication, web and JSON logs, normalizes events, correlates them with sliding-window rules, stores alerts in SQLite and generates a self-contained HTML incident report.
+**Stack:** Python · SQLite · MITRE ATT&CK · unittest  
+**Highlights:** 3 log parsers · 6 detection rules · 35 tests · CLI with `--fail-on high`
 
+### [OOP-PYTHON](https://github.com/swmeme/OOP-PYTHON) — object-oriented design study
+A didactic banking system built to practice OOP: encapsulation, composition, statements, transfers and automated tests. The README documents the model, the design decisions and a chapter-by-chapter study guide.
+**Stack:** Python · OOP · unittest  
+**Highlights:** 39 tests · protected state · clear separation between rules and messages
 
+### [DS_bootcamp](https://github.com/swmeme/DS_bootcamp) — data science notebooks
+Notebooks and exercises from the Data Science & Machine Learning bootcamp: data cleaning, exploratory analysis, visualization and model evaluation.
+**Stack:** Python · pandas · NumPy · Matplotlib · Jupyter
 
+---
 
+## Stack
+
+| Area | Tools |
+|---|---|
+| Languages | Python · SQL · C# (fundamentals) · HTML |
+| Backend | Flask · Django · REST APIs · OOP |
+| Data | pandas · NumPy · Matplotlib · Jupyter |
+| Security | Linux · networks · ISO 27001/27002 · DevSecOps · MITRE ATT&CK |
+| Tooling | Git/GitHub · SQLite · VS Code |
+
+## Education & certifications
+
+- **Tecnólogo em Defesa Cibernética** — Wyden (expected Jul 2026)
+- **IBM Back-end Professional Certificate** — in progress
+- **The Complete Data Science & Machine Learning Bootcamp** — AppBrewery, in progress
+- Courses on Alura, Udemy, Codecademy and freeCodeCamp
+
+## Private work
+
+Some client and freelance projects are private (automation, data extraction and internal tools). I am happy to walk through the architecture and code in an interview.
+
+## Contact
+
+- LinkedIn: [in/walterpiragine](https://www.linkedin.com/in/walterpiragine/)
+- Email: [walter.jnior@gmail.com](mailto:walter.jnior@gmail.com)
+
+> Open to internship and junior roles in backend development, cybersecurity (blue team) or data.
