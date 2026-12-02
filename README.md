@@ -79,22 +79,6 @@ Aberto a estágio e posições júnior em desenvolvimento back-end, segurança o
 | Security | Linux · networks · ISO 27001/27002 · DevSecOps · MITRE ATT&CK |
 | Tooling | Git/GitHub · SQLite · VS Code |
 
-## Education & certifications
 
-- **Tecnólogo em Defesa Cibernética** — Wyden (expected Jul 2026)
-- **IBM Back-end Professional Certificate** — in progress
-- **The Complete Data Science & Machine Learning Bootcamp** — AppBrewery, in progress
-- Courses on Alura, Udemy, Codecademy and freeCodeCamp
-
-## Private work
-
-Some client and freelance projects are private (automation, data extraction and internal tools). I am happy to walk through the architecture and code in an interview.
-
-## Contact
-
-- LinkedIn: [in/walterpiragine](https://www.linkedin.com/in/walterpiragine/)
-- Email: [walter.jnior@gmail.com](mailto:walter.jnior@gmail.com)
-
-> Open to internship and junior roles in backend development, cybersecurity (blue team) or data.
 
 
